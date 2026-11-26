@@ -1,0 +1,140 @@
+/* IMPORT TEST @import "./MotionArtStyle/MotionArtZones.css";
+
+
+
+/* PAGE GLOBALE */
+.MainContainer {
+   
+width: 20000px;
+height: 1184px;
+
+background-color: rgb(143, 229, 255);
+ display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline
+}
+
+
+/* CONTAINERS DE ZONES */ 
+
+.Zone1Container {
+   
+width: 3200px;
+height: 1184px;
+
+    background-color: rgb(255, 85, 85);
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+align-content: center;
+;
+
+}
+
+.Zone2Container {
+   
+width: 2800px;
+height: 1184px;
+
+    background-color: rgb(94, 147, 245);
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline
+
+}
+
+.Zone2Container {
+   
+width: 2800px;
+height: 1184px;
+
+    background-color: rgb(94, 147, 245);
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline
+
+}
+
+
+.Zone3Container {
+   
+width: 2800px;
+height: 1184px;
+
+    background-color: rgb(235, 172, 55);
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline
+
+}
+
+
+
+
+/* BOITES ZONE 1 */ 
+
+
+.Zone1Box {
+   
+width: 3100px;
+height: 1084px;
+
+    
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:center;
+align-content: center;
+gap: 200px;
+border-width: 8px;
+border-color: rgb(239, 243, 243);
+border-style: dashed;
+
+
+}
+
+
+
+
+
+
+.Object1 {
+   
+width: 500px;
+height: 700px;
+
+
+    
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+
+border-width: 8px;
+border-color: rgb(239, 243, 243);
+border-style: dashed;
+
+
+}
+
+.Object2 {
+   
+width: 500px;
+height: 700px;
+
+    
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+
+border-width: 8px;
+border-color: rgb(239, 243, 243);
+border-style: dashed;
+
+}
