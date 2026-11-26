@@ -1,5 +1,17 @@
+
+// page nicolae
+
 function App() {
   
+  // javascript va la
+
+
+
+
+
+
+
+  // html va la
   return (
     <>
 
