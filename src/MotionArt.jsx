@@ -16,7 +16,14 @@ function MotionArt() {
 Hello!!!
 
 <div className="Zone1Box">
-  <div className="Object1"></div>
+  <div className="Object1">
+  <img className="MotionIMG1" src="Images/MotionArt/Theatre.OedipeRoi.jpg" alt="Oedipe" />
+  </div>
+
+<div className="Object2"></div>
+<div className="Object2"></div>
+<div className="Object2"></div>
+<div className="Object2"></div>
 <div className="Object2"></div>
 </div>
 
@@ -37,6 +44,21 @@ Hello!!!
 
 <div className="Zone2Container">
 Hello AGAIN!!!!!
+
+
+
+<div className="Zone1Box">
+  <div className="Object1">
+  <img className="MotionIMG1" src="Images/MotionArt/Theatre.OedipeRoi.jpg" alt="Oedipe" />
+  </div>
+
+<div className="Object2"></div>
+<div className="Object2"></div>
+<div className="Object2"></div>
+<div className="Object2"></div>
+<div className="Object2"></div>
+</div>
+
 
       <p>idk</p>
 
