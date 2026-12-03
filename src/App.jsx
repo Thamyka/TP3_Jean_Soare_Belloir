@@ -1,13 +1,26 @@
 
 // page nicolae
 
+import { useEffect } from "react";
+
 function App() {
   
   // javascript va la
 
 
+  function randomPositionY(elementNic) {
+    elementNic.forEach((blockNic) => {
+      const verticalPosition = Math.random() * 80 + 10 ;
 
+      blockNic.style.top = verticalPosition + "%";
+    })
+  }
 
+  useEffect(() => {
+    randomPositionY(
+      document.querySelectorAll(".elementDeNico")
+    )
+  })
 
 
 
@@ -15,14 +28,32 @@ function App() {
   return (
     <>
 
-      <p>allo, je suis un parapghape magnifique
-      </p>
+      <div className="containerNic">
+
+        <div className="elementDeNico" id="ArtRupestreEtPigments1"></div>
+        <div className="elementDeNico" id="ArtRupestreEtPigments2"></div>
+        <div className="elementDeNico" id="ArtRupestreEtPigments3"></div>
 
 
-     {/* élément pour ce déplacer entre les page */}
-     <p><a href="litterature.html">voici le lien vers littérature</a> </p> 
-     <p> <a href="motionArt.html">voici le lien vers motionArt</a></p>
-     <p> <a href="index.html">voici le lien vers l'art</a> </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+      </div>
+
+    
+
+
+     
     </>
   )
 }
