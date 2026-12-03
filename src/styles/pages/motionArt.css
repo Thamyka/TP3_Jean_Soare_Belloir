@@ -3,17 +3,73 @@
 
 
 /* PAGE GLOBALE */
+
+.HeaderBox {
+
+width: 1250em;
+height: 7em;
+ background-color: rgb(179, 43, 38);
+ display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+align-content: center;
+}
+
+
+
+.HeaderZone1 {
+
+width: 387.5em;
+height: 7em;
+    background-color: rgb(179, 43, 38);
+    display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+align-content: center;
+gap: 2em;
+}
+
+
+.HeaderZone2 {
+
+width: 387.5em;
+height: 7em;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+align-content: center;
+gap: 2em;
+}
+
+
+.HeaderZone3 {
+
+width: 387.5em;
+height: 7em;
+    background-color: rgb(46, 56, 199);
+    display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:baseline;
+align-content: center;
+gap: 2em;
+}
+
 .MainContainer {
 
-width: 20000px;
-height: 950px;
+width: 1250em;
+height: 59.375em;
 
 background-color: rgb(168, 171, 172);
  display: flex;
 position: relative;
 flex-wrap: wrap;
 justify-content:baseline;
-gap: 10px;
+
 }
 
 
@@ -21,8 +77,8 @@ gap: 10px;
 
 .Zone1Container {
 
-width: 6200px;
-height: 950px;
+width: 387.5em;
+height: 59.375em;
 
 background-color: rgb(255, 63, 63);
 display: flex;
@@ -36,8 +92,8 @@ align-content: center;
 
 .Zone2Container {
    
-width: 6200px;
-height: 950px;
+width: 387.5em;
+height: 59.375em;
 
     background-color: rgb(56, 56, 56);
 display: flex;
@@ -46,12 +102,13 @@ flex-wrap: wrap;
 justify-content:baseline;
 align-content: center;
 
+
 }
 
 .Zone3Container {
    
-width: 6200px;
-height: 950px;
+width: 387.5em;
+height: 59.375em;
 
     background-color: rgb(94, 147, 245);
 display: flex;
@@ -65,13 +122,13 @@ align-content: center;
 
 
 
-/* BOITES ZONE 1 */ 
+/* BOITES DE ZONES*/ 
 
 
 .Zone1Box {
    
-width: 6120px;
-height: 880px;
+width: 382.5em;
+height: 55em;
 
     
 display: flex;
@@ -79,9 +136,9 @@ position: relative;
 flex-wrap: wrap;
 justify-content:center;
 align-content: center;
-gap: 200px;
-border-width: 8px;
-border-color: rgb(239, 243, 243);
+gap: 12.5em;
+border-width: 0.5em;
+border-color: rgb(0, 225, 255);
 border-style: dashed;
 
 
@@ -91,10 +148,56 @@ border-style: dashed;
 
 
 
+.Zone2Box {
+   
+width: 382.5em;
+height: 55em;
+
+    
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:center;
+align-content: center;
+gap: 12.5em;
+border-width: 0.5em;
+border-color: rgb(239, 243, 243);
+border-style: dashed;
+
+
+}
+
+
+.Zone3Box {
+   
+width: 382.5em;
+height: 55em;
+
+    
+display: flex;
+position: relative;
+flex-wrap: wrap;
+justify-content:center;
+align-content: center;
+gap: 12.5em;
+border-width: 0.5em;
+border-color: rgb(255, 30, 30);
+border-style: dashed;
+
+
+}
+
+
+
+
+
+
+
+
 .Object1 {
    
-width: 500px;
-height: 700px;
+width: 31.25em;
+height: 43.75em;
 
 
     
@@ -103,7 +206,7 @@ position: relative;
 flex-wrap: wrap;
 justify-content:baseline;
 
-border-width: 8px;
+border-width: 0.5em;
 border-color: rgb(239, 243, 243);
 border-style: dashed;
 
@@ -112,8 +215,8 @@ border-style: dashed;
 
 .Object2 {
    
-width: 500px;
-height: 700px;
+width: 31.25em;
+height: 43.75em;
 
     
 display: flex;
@@ -121,7 +224,7 @@ position: relative;
 flex-wrap: wrap;
 justify-content:baseline;
 
-border-width: 8px;
+border-width: 0.5em;
 border-color: rgb(239, 243, 243);
 border-style: dashed;
 
