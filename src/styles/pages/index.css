@@ -3,3 +3,31 @@
 
 /* page nicolae */
 
+
+
+.containerNic {
+    position: relative;
+    width: max-content;
+    min-width: 100vw;
+    height: 100vh;
+}
+
+.elementDeNico {
+    position: absolute;
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+
+#ArtRupestreEtPigments1 {
+    left: 10px;
+}
+
+#ArtRupestreEtPigments2 {
+    left: 150px;
+}
+
+#ArtRupestreEtPigments3 {
+    left: 300px;
+}
