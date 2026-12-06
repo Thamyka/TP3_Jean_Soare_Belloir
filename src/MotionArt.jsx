@@ -33,7 +33,7 @@ function MotionArt() {
 
 <div className="MainContainer">
 
-{/* ZONE 1 */}
+{/* ZONE 1 THEATRE */}
 
 <div className="Zone1Container">
 <div className="Zone1Box">
@@ -67,29 +67,57 @@ function MotionArt() {
 </div>
 
 
-{/* ZONE 2  */}
+{/* ZONE 2 CINEMA */}
 
 <div className="Zone2Container">
-
-
 <div className="Zone2Box">
-  <div className="Object1">
-  <img className="MotionIMG1" src="Images/MotionArt/Theatre.OedipeRoi.jpg" alt="Oedipe" />
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/HorseInMotion_Poster.webp" alt="Horse" />
+    <p className="MotionTexte">Description1</p>
   </div>
 
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-</div>
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/train.jpg" alt="Train" />
+    <p className="MotionTexte">Description2 </p>
+  </div>
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/Voyage_dans_la_lune_title_card.png" alt="Lune" />
+    <p className="MotionTexte">Description3 </p>
+  </div>
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/metropolis-1927.webp" alt="Metropolis" />
+    <p className="MotionTexte">Description4 </p>
+  </div>
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/CitizenKanePoster.jpg" alt="CitizenKane" />
+    <p className="MotionTexte">Description5 </p>
+  </div>
+
+    <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/Godzilla/Godzilla(nobg).png" alt="Godzilla" />
+    <p className="MotionTexte">Description6 </p>
+  </div>
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/StarWars/StarWarsPoster.jpg" alt="StarWars" />
+    <p className="MotionTexte">Description7 </p>
+  </div>
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Cinema/JurrasicPark/Jurassic_Park_poster.jpg" alt="JurrasicPark" />
+    <p className="MotionTexte">Description8 </p>
+  </div>
 
 </div>
+</div>
 
 
-{/* ZONE 3  */}
+
+{/* ZONE 3 ANIMATION */}
 
 
 <div className="Zone3Container">
