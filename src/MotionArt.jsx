@@ -40,27 +40,28 @@ function MotionArt() {
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Theatre/OedipeRoi.jpg" alt="OedipeRoi" />
-    <p className="MotionTexte">Description1</p>
+    <p className="MotionTexte">Oedipe roi, Sophocle (v. 429 av. J.-C.)
+</p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Theatre/RomeoJuliette.jpg" alt="RomeoJuliette" />
-    <p className="MotionTexte">Description2 </p>
+    <p className="MotionTexte">Roméo et Juliette, Shakespeare (v. 1597) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Theatre/TartuffeMoliere.jpg" alt="Tartuffe" />
-    <p className="MotionTexte">Description3 </p>
+    <p className="MotionTexte">Tartuffe, Molière (1664) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Theatre/CyranoDeBergerac.jpg" alt="CyranoBergerac" />
-    <p className="MotionTexte">Description4 </p>
+    <p className="MotionTexte">Cyrano de Bergerac, Edmond Rostand (1897) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Theatre/LesBellesSoeurs_MichelTemblay.avif" alt="BellesSoeurs" />
-    <p className="MotionTexte">Description5 </p>
+    <p className="MotionTexte">Les Belles-sœurs, Michel Tremblay (1968) </p>
   </div>
 
 </div>
@@ -74,42 +75,44 @@ function MotionArt() {
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/HorseInMotion_Poster.webp" alt="Horse" />
-    <p className="MotionTexte">Description1</p>
+    <p className="MotionTexte">The Horse in motion, Eadweard Muybridge (1870)</p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/train.jpg" alt="Train" />
-    <p className="MotionTexte">Description2 </p>
+    <p className="MotionTexte">L'Arrivée d'un train en gare de La Ciotat, frères Lumière (1896) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/Voyage_dans_la_lune_title_card.png" alt="Lune" />
-    <p className="MotionTexte">Description3 </p>
+    <p className="MotionTexte">Le Voyage dans la Lune, Georges Méliès (1902)
+ </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/metropolis-1927.webp" alt="Metropolis" />
-    <p className="MotionTexte">Description4 </p>
+    <p className="MotionTexte">Metropolis, Fritz Lang (1927) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/CitizenKanePoster.jpg" alt="CitizenKane" />
-    <p className="MotionTexte">Description5 </p>
+    <p className="MotionTexte">Citizen Kane, Orson Welles (1941) </p>
   </div>
 
     <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/Godzilla/Godzilla(nobg).png" alt="Godzilla" />
-    <p className="MotionTexte">Description6 </p>
+    <p className="MotionTexte">Godzilla,Tomoyuki Tanaka (1954) </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/StarWars/StarWarsPoster.jpg" alt="StarWars" />
-    <p className="MotionTexte">Description7 </p>
+    <p className="MotionTexte">Star Wars, George Lucas (1977)
+ </p>
   </div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/JurrasicPark/Jurassic_Park_poster.jpg" alt="JurrasicPark" />
-    <p className="MotionTexte">Description8 </p>
+    <p className="MotionTexte">Jurassic Park, Steven Spielberg (1993) </p>
   </div>
 
 </div>
@@ -127,42 +130,42 @@ function MotionArt() {
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Animation/Fantasmagorie.jpg" alt="Fantasmagorie" />
-    <p className="MotionTexte">Description1</p>
+    <p className="MotionTexte">Fantasmagorie, Émile Cohl (1908)</p>
   </div>
 
   <div className="Object">
      <img className="MotionIMG" src="Images/MotionArt/Animation/GertrieLeDinosaure_Poster.jpg" alt="Gertrie" />
-    <p className="MotionTexte">Description2 </p>
+    <p className="MotionTexte">Gertie le dinosaure, Winsor McCay (1914) </p>
   </div>
 
   <div className="Object">
    <img className="MotionIMG" src="Images/MotionArt/Animation/SteamboatWillie.jpg" alt="SteamboatWillie" />
-    <p className="MotionTexte">Description3 </p>
+    <p className="MotionTexte">Steamboat Willie, Disney (1928) </p>
   </div>
 
   <div className="Object">
      <img className="MotionIMG" src="Images/MotionArt/Animation/BlancheNeige.jpg" alt="BlacheNeige" />
-    <p className="MotionTexte">Description4 </p>
+    <p className="MotionTexte">Blanche-Neige et les sept nains, Disney (1937) </p>
   </div>
 
   <div className="Object">
      <img className="MotionIMG" src="Images/MotionArt/Animation/AstroBoyPoster.jpg" alt="Astroboy" />
-    <p className="MotionTexte">Description5 </p>
+    <p className="MotionTexte">Astro Boy, Osamu Tezuka (1963) </p>
   </div>
 
     <div className="Object">
       <img className="MotionIMG" src="Images/MotionArt/Animation/AkiraPoster.jpg" alt="Akira" />
-    <p className="MotionTexte">Description6 </p>
+    <p className="MotionTexte">Akira, Katsuhiro Otomo (1988) </p>
   </div>
 
   <div className="Object">
    <img className="MotionIMG" src="Images/MotionArt/Animation/Fantasmagorie.jpg" alt="RoiLion" />
-    <p className="MotionTexte">Description7 </p>
+    <p className="MotionTexte">Le Roi lion, Disney (1994) </p>
   </div>
 
   <div className="Object">
      <img className="MotionIMG" src="Images/MotionArt/Animation/VoyageDeChihiro.jpg" alt="Chihiro" />
-    <p className="MotionTexte">Description8 </p>
+    <p className="MotionTexte">Le Voyage de Chihiro, Hayao Miyazaki (2001) </p>
   </div>
 
 </div>
