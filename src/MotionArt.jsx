@@ -124,29 +124,54 @@ function MotionArt() {
 
 
 <div className="Zone3Box">
-  <div className="Object1">
-  <img className="MotionIMG1" src="Images/MotionArt/Theatre.OedipeRoi.jpg" alt="Oedipe" />
+
+  <div className="Object">
+    <img className="MotionIMG" src="Images/MotionArt/Animation/Fantasmagorie.jpg" alt="Fantasmagorie" />
+    <p className="MotionTexte">Description1</p>
   </div>
 
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-<div className="Object2"></div>
-</div>
+  <div className="Object">
+     <img className="MotionIMG" src="Images/MotionArt/Animation/GertrieLeDinosaure_Poster.jpg" alt="Gertrie" />
+    <p className="MotionTexte">Description2 </p>
+  </div>
+
+  <div className="Object">
+   <img className="MotionIMG" src="Images/MotionArt/Animation/SteamboatWillie.jpg" alt="SteamboatWillie" />
+    <p className="MotionTexte">Description3 </p>
+  </div>
+
+  <div className="Object">
+     <img className="MotionIMG" src="Images/MotionArt/Animation/BlancheNeige.jpg" alt="BlacheNeige" />
+    <p className="MotionTexte">Description4 </p>
+  </div>
+
+  <div className="Object">
+     <img className="MotionIMG" src="Images/MotionArt/Animation/AstroBoyPoster.jpg" alt="Astroboy" />
+    <p className="MotionTexte">Description5 </p>
+  </div>
+
+    <div className="Object">
+      <img className="MotionIMG" src="Images/MotionArt/Animation/AkiraPoster.jpg" alt="Akira" />
+    <p className="MotionTexte">Description6 </p>
+  </div>
+
+  <div className="Object">
+   <img className="MotionIMG" src="Images/MotionArt/Animation/Fantasmagorie.jpg" alt="RoiLion" />
+    <p className="MotionTexte">Description7 </p>
+  </div>
+
+  <div className="Object">
+     <img className="MotionIMG" src="Images/MotionArt/Animation/VoyageDeChihiro.jpg" alt="Chihiro" />
+    <p className="MotionTexte">Description8 </p>
+  </div>
 
 </div>
-
-
-
 </div>
 
 {/* END */}
 
 
-
+</div>
 
 
     </>
