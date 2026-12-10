@@ -17,14 +17,17 @@ function MotionArt() {
      <p><a href="litterature.html">voici le lien vers littérature</a></p>
      <p><a href="motionArt.html">voici le lien vers motionArt</a></p>
      <p><a href="index.html">voici le lien vers l'art</a></p>
+       <h2 className="HeaderTitre">Théâtre</h2>
+       
+       
 </header>
 
 <header className="HeaderZone2">
-
+<h2 className="HeaderTitre">Cinéma</h2>
 </header>
 
 <header className="HeaderZone3">
-
+  <h2 className="HeaderTitre">Animation</h2>
 </header>
 
 </header>
@@ -83,11 +86,13 @@ function MotionArt() {
     <p className="MotionTexte">L'Arrivée d'un train en gare de La Ciotat, frères Lumière (1896) </p>
   </div>
 
-  <div className="Object">
+  <div className="Object Lune">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/Voyage_dans_la_lune_title_card.png" alt="Lune" />
+       <img className="MoonFace" src="Images/MotionArt/Cinema/BnW movies/Lune_png.png" alt="LuneFace" />
     <p className="MotionTexte">Le Voyage dans la Lune, Georges Méliès (1902)
  </p>
-  </div>
+ 
+  </div> 
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/metropolis-1927.webp" alt="Metropolis" />
@@ -99,10 +104,12 @@ function MotionArt() {
     <p className="MotionTexte">Citizen Kane, Orson Welles (1941) </p>
   </div>
 
-    <div className="Object">
-    <img className="MotionIMG" src="Images/MotionArt/Cinema/Godzilla/Godzilla(nobg).png" alt="Godzilla" />
-    <p className="MotionTexte">Godzilla,Tomoyuki Tanaka (1954) </p>
-  </div>
+
+ <div className="Object Godzilla">
+  <img className="MotionIMG" src="Images/MotionArt/Cinema/Godzilla/Godzilla(nobg).png" alt="Godzilla" />
+  <img className="GodzillaKanji" src="Images/MotionArt/Cinema/Godzilla/GodzillaKanji.png" alt="Kanji" />
+  <p className="MotionTexte">Godzilla,Tomoyuki Tanaka (1954)</p>
+</div>
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/StarWars/StarWarsPoster.jpg" alt="StarWars" />
@@ -153,13 +160,17 @@ function MotionArt() {
     <p className="MotionTexte">Astro Boy, Osamu Tezuka (1963) </p>
   </div>
 
-    <div className="Object">
-      <img className="MotionIMG" src="Images/MotionArt/Animation/AkiraPoster.jpg" alt="Akira" />
-    <p className="MotionTexte">Akira, Katsuhiro Otomo (1988) </p>
-  </div>
+
+
+<div className="Object Akira">
+  <img className="MotionIMG" src="Images/MotionArt/Animation/AkiraPoster.jpg" alt="AkiraPoster" />
+  <img className="AkiraPerso" src="Images/MotionArt/Animation/Akira(nobg).png" alt="AkiraChar" />
+  <img className="AkiraLogo" src="Images/MotionArt/Animation/AkiraLogo.svg" alt="LogoAKira" />
+  <p className="MotionTexte">Akira, Katsuhiro Otomo (1988)</p>
+</div>
 
   <div className="Object">
-   <img className="MotionIMG" src="Images/MotionArt/Animation/Fantasmagorie.jpg" alt="RoiLion" />
+   <img className="MotionIMG" src="Images/MotionArt/Animation/RoiLionPoster.jpg" alt="RoiLion" />
     <p className="MotionTexte">Le Roi lion, Disney (1994) </p>
   </div>
 
