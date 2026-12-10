@@ -86,11 +86,13 @@ function MotionArt() {
     <p className="MotionTexte">L'Arrivée d'un train en gare de La Ciotat, frères Lumière (1896) </p>
   </div>
 
-  <div className="Object">
+  <div className="Object Lune">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/Voyage_dans_la_lune_title_card.png" alt="Lune" />
+       <img className="MoonFace" src="Images/MotionArt/Cinema/BnW movies/Lune_png.png" alt="LuneFace" />
     <p className="MotionTexte">Le Voyage dans la Lune, Georges Méliès (1902)
  </p>
-  </div>
+ 
+  </div> 
 
   <div className="Object">
     <img className="MotionIMG" src="Images/MotionArt/Cinema/BnW movies/metropolis-1927.webp" alt="Metropolis" />
