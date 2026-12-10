@@ -122,6 +122,45 @@ box-sizing: border-box;
 }
 /* IMAGES/DESCRIPTIOPNS*/
 
+
+.Godzilla {
+position: relative;
+}
+
+.GodzillaKanji {
+position: absolute;
+top: -4em;
+left: 8em;
+width: 200%;
+height: 52em;
+object-fit: contain;
+overflow: hidden;
+}
+
+
+.Akira {
+position: relative;
+}
+
+.AkiraPerso {
+position: absolute;
+top: -25em;
+left: -9.5em;
+width: 170%;
+height: 105em;
+object-fit: contain;
+}
+
+.AkiraLogo {
+position: absolute;
+top: -18em;  
+left: -4.5em;
+width: 130%;
+height: 90em; 
+object-fit: contain;
+}
+
+
 .Object {
 width: 31.25em;
 height: 43.75em;

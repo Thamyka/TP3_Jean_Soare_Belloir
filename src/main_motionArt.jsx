@@ -3,7 +3,8 @@ import { createRoot } from 'react-dom/client'
 import './styles/styles.css'
 import MotionArt from './MotionArt'
 import { gsap } from "gsap";
-
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+gsap.registerPlugin(ScrollTrigger);
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -23,6 +24,49 @@ setTimeout(() => {
     duration: 1,
     ease: "power2.out"
   });
+
+
+  /* ANIMATION GODZILLA */
+  gsap.from(".GodzillaKanji", {
+    autoAlpha: 0,
+    scale: 3.5,
+    duration: 0.8,
+    ease: "power2.out",
+    left: 200,
+    scrollTrigger: {
+      trigger: ".Godzilla",
+      horizontal: true,
+      start: "left center",
+      markers: true, 
+    },
+  });
+
+
+
+    /* ANIMATION AKIRA */
+  const timelineAkira = gsap.timeline({
+    scrollTrigger: {
+      trigger: ".Akira",
+      horizontal: true,
+      start: "left center",
+    },
+  });
+
+  timelineAkira.from(".AkiraPerso", {
+    autoAlpha: 0,
+    x: -100,
+    duration: 1,
+    ease: "power2.out"
+  });
+
+  timelineAkira.from(".AkiraLogo", {
+    autoAlpha: 0,
+    scale: 1.5,
+    duration: 0.8,
+    ease: "power2.out"
+  }, "-=0.3");
+
+
 
 }, 100);
 
