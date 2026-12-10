@@ -26,6 +26,25 @@ setTimeout(() => {
   });
 
 
+
+  /* ANIMATION LUNE */
+  gsap.from(".MoonFace", {
+    autoAlpha: 0,
+    scale: 3.5,
+    duration: 2,
+    ease: "power2.out",
+    right: 200,
+    scrollTrigger: {
+      trigger: ".Lune",
+      horizontal: true,
+      start: "right center",
+      markers: false, 
+    },
+  });
+
+
+
+
   /* ANIMATION GODZILLA */
   gsap.from(".GodzillaKanji", {
     autoAlpha: 0,
