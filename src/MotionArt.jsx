@@ -17,14 +17,17 @@ function MotionArt() {
      <p><a href="litterature.html">voici le lien vers littérature</a></p>
      <p><a href="motionArt.html">voici le lien vers motionArt</a></p>
      <p><a href="index.html">voici le lien vers l'art</a></p>
+       <h2 className="HeaderTitre">Théâtre</h2>
+       
+       
 </header>
 
 <header className="HeaderZone2">
-
+<h2 className="HeaderTitre">Cinéma</h2>
 </header>
 
 <header className="HeaderZone3">
-
+  <h2 className="HeaderTitre">Animation</h2>
 </header>
 
 </header>
