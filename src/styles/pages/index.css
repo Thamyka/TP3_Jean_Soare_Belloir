@@ -4,30 +4,279 @@
 /* page nicolae */
 
 
-
-.containerNic {
+/*                     sa ne march pas. pas sure pourquoi */
+/* .containerNic {
     position: relative;
     width: max-content;
     min-width: 100vw;
     height: 100vh;
+    display: flex;
+    overflow-x: auto;
+} */
+/*                    version 2 */
+
+.containerNic {
+    position: relative;
+    width: 98vw;
+    height: 98vh;
+    overflow-x: auto;
+    overflow-y: hidden;
+    background-color: rgb(110, 116, 121);
 }
+
+.custom1 {
+    position: relative;
+    display: flex;
+    width: max-content;
+    min-width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
 
 .elementDeNico {
     position: absolute;
-    height: 100px;
-    width: 100px;
-    background-color: red;
+    height: 400px;
+    width: 500px;
+
+
 }
 
 
-#ArtRupestreEtPigments1 {
-    left: 10px;
+.elementDeNico img {
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
 }
 
-#ArtRupestreEtPigments2 {
-    left: 150px;
+
+/* avant interaction */
+
+.instructionNic {
+    position: relative;
+    width: 16rem;
+    height: 12rem;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    top: 30%;
+    left: 600px;
+}
+.textDramaNic {
+    color: rgb(255, 255, 255);
+    font-size: 175%;
+    font-family: 'Times New Roman', Times, serif;
+}
+.textMoinDramNic {
+    color: rgb(255, 255, 255);
+    font-size: 100%;
+    font-family: 'Times New Roman', Times, serif;
 }
 
-#ArtRupestreEtPigments3 {
-    left: 300px;
+
+.instructionDeDebuttext {
+    color: rgb(255, 255, 255);
+    font-size: 175%;
+    font-family: 'Times New Roman', Times, serif;
+    
 }
+
+.instructionDeDebutdiv {
+    position: absolute;
+    top: 500px;
+    left: 700px;
+    transform-origin: center center;
+}
+
+
+/* text */
+
+
+
+.Infotext {
+    color: white;
+    font-size: 175%;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+
+
+/* ART RUPESTRE */
+#InfoDump {
+    left: 1500px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#IntroductionArtRupestre { left: 1800px; }
+
+#ArtRupestreEtPigments1 { left: 2200px; }
+
+#ArtRupestreEtPigments2 { left: 2780px; }
+
+#ArtRupestreEtPigments3 { left: 3450px; }
+
+
+/* SCULPTURES */
+
+#InfoDump1 {
+    left: 3970px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#Sculptures1 { left: 4500px; }
+
+#Sculptures2 { left: 5110px; }
+
+#Sculptures3 { left: 5680px; }
+
+#Jouet1 { left: 6100px; }
+
+
+/* POTERIES */
+
+#InfoDump2 {
+    left: 6200px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Poteries1 { left: 6725px; }
+
+#Poteries2 { left: 7290px; }
+
+
+/* ARCHITECTURE */
+
+#InfoDump3 {
+    left: 7800px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Architecture1 { left: 8320px; }
+
+#Architecture2 { left: 8860px; }
+
+#Architecture3 { left: 9370px; }
+
+
+
+
+/* ÉCRITURE */
+#InfoDump4 {
+    left: 10000px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(111, 0, 255);
+    
+}
+
+#Ecriture1 { left: 10600px; }
+
+
+
+/* MOSAÏQUES */
+
+#InfoDump5 {
+    left: 11150px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Mosaiques1 { left: 11700px; }
+
+#Mosaiques2 { left: 12320px; }
+
+
+/* THÉÂTRE */
+
+#InfoDump6 {
+    left: 13050px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(111, 0, 255);
+}
+
+#Theatre1 { left: 13600px; }
+
+/* jouet */
+
+.jouetBackground {
+    position: absolute;
+        left: 14350px;
+        top: 50%;
+
+}
+
+
+/* BIJOUX */
+#InfoDump7 {
+    left: 14950px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#Bijoux1 { left: 15700px; }
+
+#Bijoux2 { left: 16320px; }
+
+
+
+/* PRESSE À IMPRIMER */
+#InfoDump8 {
+    left: 16950px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#PresseImprimer1 { left: 17700px; }
+
+
+/* PHOTOGRAPHIE */
+
+#InfoDump9 {
+    left: 18450px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+#IntroductionPhotographie { left: 18600px; }
+#Photographie1 { left: 19100px; }
+#Photographie2 { left: 19700px; }

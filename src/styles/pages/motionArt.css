@@ -95,6 +95,16 @@ gap: 12.5em;
 border-width: 0.5em;
 border-color: rgb(0, 225, 255);
 border-style: dashed;
+}
+
+
+
+.Object1 {
+   
+width: 500px;
+height: 700px;
+
+
 box-sizing: border-box;
 }
 
