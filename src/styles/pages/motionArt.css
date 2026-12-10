@@ -1,5 +1,4 @@
-/* IMPORT TEST @import "./MotionArtStyle/MotionArtZones.css";
-
+/* TIMOTHY BELLOIR */
 
 
 
@@ -9,8 +8,6 @@ body {
 margin: 0;
 overflow-y: hidden;
 }
-
-
 
 
 /* HEADER */
@@ -46,6 +43,20 @@ height: 100%;
 background-color: rgb(46, 56, 199);
 position: relative;
 }
+
+.HeaderTitre {
+position: absolute;
+color: white;
+left: 50%;;
+font-size: 2.5em;
+}
+
+
+
+
+
+
+
 
 /* MIANCONTAINER*/
 .MainContainer {
@@ -99,17 +110,6 @@ border-width: 0.5em;
 border-style: dashed; */
 }
 
-
-
-.Object1 {
-   
-width: 500px;
-height: 700px;
-
-
-box-sizing: border-box;
-}
-
 .Zone2Box {
 width: 382.5em;
 height: 55em;
@@ -136,46 +136,12 @@ border-width: 0.5em;
 border-style: dashed; */
 box-sizing: border-box;
 }
+
+
+
+
+
 /* IMAGES/DESCRIPTIOPNS*/
-
-
-.Godzilla {
-position: relative;
-}
-
-.GodzillaKanji {
-position: absolute;
-top: -4em;
-left: 8em;
-width: 200%;
-height: 52em;
-object-fit: contain;
-overflow: hidden;
-}
-
-
-.Akira {
-position: relative;
-}
-
-.AkiraPerso {
-position: absolute;
-top: -25em;
-left: -9.5em;
-width: 170%;
-height: 105em;
-object-fit: contain;
-}
-
-.AkiraLogo {
-position: absolute;
-top: -18em;  
-left: -4.5em;
-width: 130%;
-height: 90em; 
-object-fit: contain;
-}
-
 
 .Object {
 width: 31.25em;
@@ -204,9 +170,67 @@ background-color: rgba(0, 0, 0, 0.6);
 flex: 1; 
 }
 
-.HeaderTitre {
-position: absolute;
-color: white;
-left: 50%;;
-font-size: 2.5em;
+
+
+
+
+
+
+/* Moon Image*/
+
+.Lune{
+position: relative;
 }
+
+.MoonFace {
+position: absolute;
+top: -15em;
+left: -3.5em;
+width: 120%;
+height: 52em;
+object-fit: contain;
+overflow: hidden;
+}
+
+
+
+
+/* Godzilla Images*/
+.Godzilla {
+position: relative;
+}
+
+.GodzillaKanji {
+position: absolute;
+top: -4em;
+left: 8em;
+width: 200%;
+height: 52em;
+object-fit: contain;
+overflow: hidden;
+}
+
+/* Akira Images*/
+.Akira {
+position: relative;
+}
+
+.AkiraPerso {
+position: absolute;
+top: -25em;
+left: -9.5em;
+width: 170%;
+height: 105em;
+object-fit: contain;
+}
+
+.AkiraLogo {
+position: absolute;
+top: -18em;  
+left: -4.5em;
+width: 130%;
+height: 90em; 
+object-fit: contain;
+}
+
+
