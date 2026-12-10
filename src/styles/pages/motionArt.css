@@ -14,15 +14,15 @@ margin: 0;
 
 /* HEADER */
 .HeaderBox {
-width: 1250em;
-height: 7em;
+width: 1163em;
+height: 10vh;
 background-color: rgb(179, 43, 38);
 display: flex;
 }
 
 .HeaderZone1 {
 width: 387.5em;
-height: 7em;
+height: 100%;
 background-color: rgb(179, 43, 38);
 display: flex;
 align-items: center;
@@ -34,24 +34,25 @@ position: relative;
 
 .HeaderZone2 {
 width: 387.5em;
-height: 7em;
+height: 100%;
 background-color: rgb(0, 0, 0);
 position: relative;
 }
 
 .HeaderZone3 {
 width: 387.5em;
-height: 7em;
+height: 100%;
 background-color: rgb(46, 56, 199);
 position: relative;
 }
 
 /* MIANCONTAINER*/
 .MainContainer {
-width: 1250em;
+width: 1162.5em;
 height: 100vh;
 background-color: rgb(168, 171, 172);
 display: flex;
+overflow: hidden;
 }
 
 /* CONTAINERS DE ZONES */
@@ -93,8 +94,8 @@ justify-content: center;
 align-items: center;
 gap: 12.5em;
 border-width: 0.5em;
-border-color: rgb(0, 225, 255);
-border-style: dashed;
+/* border-color: rgb(0, 225, 255); 
+border-style: dashed; */
 }
 
 
@@ -116,8 +117,8 @@ justify-content: center;
 align-items: center;
 gap: 12.5em;
 border-width: 0.5em;
-border-color: rgb(239, 243, 243);
-border-style: dashed;
+/* border-color: rgb(239, 243, 243); 
+border-style: dashed; */
 box-sizing: border-box;
 
 }
@@ -130,8 +131,8 @@ justify-content: center;
 align-items: center;
 gap: 12.5em;
 border-width: 0.5em;
-border-color: rgb(255, 30, 30);
-border-style: dashed;
+/* border-color: rgb(255, 30, 30); 
+border-style: dashed; */
 box-sizing: border-box;
 }
 /* IMAGES/DESCRIPTIOPNS*/

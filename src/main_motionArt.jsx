@@ -37,7 +37,7 @@ setTimeout(() => {
       trigger: ".Godzilla",
       horizontal: true,
       start: "left center",
-      markers: true, 
+      markers: false, 
     },
   });
 
