@@ -5,9 +5,15 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   base: '/website/',
   plugins: [react()],
-  input: {
+  build: {
+emptyOutDir: true,
+rollupOptions: {
+input: {
 main: 'index.html',
 page2: 'litterature.html',
 page3: 'motionArt.html'
 },
+
+},
+ }
 })
