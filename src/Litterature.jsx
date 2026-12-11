@@ -23,7 +23,7 @@ const livres = [
     nom: "Jetons de comptabilité mésopotamiens",
     date: "8500–3500 av. J.-C.",
     description: "Petits objets d'argile utilisés pour compter et enregistrer des biens comme les animaux, les céréales et les produits échangés. Ils permettaient de garder une trace des transactions avant l'apparition de l'écriture.",
-    src: "src/Images/litterature/jetons.jpg",
+    src: "public/Images/litterature/jetons.jpg",
     alt: "Anciens jetons de comptabilité en argile"
   },
   {
@@ -47,7 +47,7 @@ const livres = [
     nom: "Écriture de la vallée de l'Indus",
     date: "2600–1900 av. J.-C.",
     description: "Ensemble de symboles retrouvés sur des sceaux, des poteries et des objets anciens. Cette écriture n'a toujours pas été déchiffrée avec certitude par les chercheurs.",
-    src:"src/Images/litterature/Écriture de la vallée de l'Indus.jpg" ,
+    src:"public/Images/litterature/Écriture de la vallée de l'Indus.jpg" ,
     alt: "Sceau ancien portant des symboles de la vallée de l'Indus"
   },
   {
@@ -55,7 +55,7 @@ const livres = [
     nom: "Textes des pyramides",
     date: "2350 av. J.-C.",
     description: "Textes religieux gravés sur les murs de certaines pyramides égyptiennes. Ils contiennent des prières et des formules destinées à guider et protéger les pharaons dans l'au-delà.",
-    src: "src/Images/litterature/Textes des pyramides.jpg",
+    src: "public/Images/litterature/Textes des pyramides.jpg",
     alt: "Textes anciens gravés sur les murs d'une pyramide"
   },
   {
@@ -95,7 +95,7 @@ const livres = [
     nom: "Alphabet phénicien",
     date: "1050 av. J.-C.",
     description: "Alphabet ancien utilisé par les Phéniciens, un peuple de navigateurs et de commerçants. Son système de signes a influencé plusieurs alphabets, notamment le grec et le latin.",
-    src: "src/Images/litterature/Alphabet phénicien.jpg",
+    src: "public/Images/litterature/Alphabet phénicien.jpg",
     alt: "Inscription ancienne en alphabet phénicien"
   },
   {
@@ -151,7 +151,7 @@ const livres = [
     nom: "Nouveau Testament",
     date: "Ier siècle",
     description: "Ensemble de textes fondateurs du christianisme racontant la vie de Jésus, ses enseignements et les débuts des premières communautés chrétiennes. Il comprend notamment les quatre Évangiles.",
-    src: "src/Images/litterature/Nouveau Testament.jpg",
+    src: "public/Images/litterature/Nouveau Testament.jpg",
     alt: "Manuscrit ancien du Nouveau Testament"
   },
   {
@@ -167,7 +167,7 @@ const livres = [
     nom: "Les Mille et Une Nuits",
     date: "Compilation sur plusieurs siècles",
     description: "Recueil de contes issus de différentes traditions du Moyen-Orient et d'Asie. L'histoire principale suit Shéhérazade, qui raconte chaque nuit un nouveau récit pour sauver sa vie.",
-    src: "src/Images/litterature/Les Mille et Une Nuits.jpg",
+    src: "public/Images/litterature/Les Mille et Une Nuits.jpg",
     alt: "Manuscrit ancien des Mille et Une Nuits"
   },
   {
@@ -183,7 +183,7 @@ const livres = [
     nom: "La Divine Comédie",
     date: "1321",
     description: "Poème de Dante Alighieri racontant son voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis. L'œuvre explore la justice, la religion et le destin de l'humanité.",
-    src: "src/Images/litterature/La Divine Comédie.jpg",
+    src: "public/Images/litterature/La Divine Comédie.jpg",
     alt: "Manuscrit illustré de La Divine Comédie"
   },
   {
@@ -215,7 +215,7 @@ const livres = [
     nom: "Le Prince",
     date: "1532",
     description: "Traité politique de Nicolas Machiavel qui examine les moyens d'obtenir et de conserver le pouvoir. L'auteur analyse les stratégies des dirigeants et les relations entre politique et morale.",
-    src: "src/Images/litterature/Le Prince.jpg",
+    src: "public/Images/litterature/Le Prince.jpg",
     alt: "Première édition du Prince de Machiavel"
   },
   {
@@ -223,7 +223,7 @@ const livres = [
     nom: "La Pérégrination vers l'Ouest",
     date: "XVIe siècle",
     description: "Roman chinois racontant le voyage du moine Xuanzang vers l'Inde, accompagné du célèbre roi des singes Sun Wukong. Le récit mélange aventures fantastiques, humour et spiritualité.",
-    src: "src/Images/litterature/La Pérégrination vers l'Ouest.jpg",
+    src: "public/Images/litterature/La Pérégrination vers l'Ouest.jpg",
     alt: "Illustration ancienne de La Pérégrination vers l'Ouest"
   },
   {
@@ -327,7 +327,7 @@ const livres = [
     nom: "In the Sunroom",
     date: "1970",
     description: "Œuvre dont le titre et les informations bibliographiques restent à confirmer. Son résumé devra être précisé lorsque l'auteur et l'édition exacte auront été identifiés.",
-    src: "src/Images/litterature/In the Sunroom (Sanrūmu nite).jpg",
+    src: "public/Images/litterature/In the Sunroom (Sanrūmu nite).jpg",
     alt: "Couverture du livre In the Sunroom"
   },
   {
@@ -351,7 +351,7 @@ const livres = [
     nom: "Maus",
     date: "1980–1991",
     description: "Bande dessinée autobiographique d'Art Spiegelman racontant l'expérience de son père pendant la Shoah. L'œuvre aborde la mémoire, les traumatismes, la famille et la transmission de l'histoire.",
-    src: "src/Images/litterature/Maus.jpg",
+    src: "public/Images/litterature/Maus.jpg",
     alt: "Couverture de Maus d'Art Spiegelman"
   },
   {
@@ -375,7 +375,7 @@ const livres = [
     nom: "Speak",
     date: "1999",
     description: "Roman de Laurie Halse Anderson racontant l'histoire de Melinda, une adolescente qui s'isole après un événement traumatisant. Le récit aborde le silence, l'isolement, le traumatisme et la reconstruction.",
-    src: "src/Images/litterature/Speak.jpg",
+    src: "public/Images/litterature/Speak.jpg",
     alt: "Couverture du roman Speak de Laurie Halse Anderson"
   },
   {
