@@ -1,73 +1,54 @@
-*{
+/* Thamyka */
+*
+{
     padding: 0;
     margin: 0;
 }
 
+/* Éléments présents avant les livres */
 #bodyLitt{
-    /* background-color: rgb(184, 138, 245); */
     background-color: rgb(197, 209, 179);
+    width: 625em;
     overflow-x: scroll ;
     overflow-y: hidden;
-     /* transform: rotate(-90deg);
-    transform-origin: right top; */
     scroll-behavior: smooth;
-    width: 20000px;
+    font-family: 'Candara', sans-serif;
 }
-
 
 #corpLitt{
-    /* transform: rotate(-90deg); */
-    height: 600px;
-    width: 26000px;
-    top:50px;
-    translate:1%;
-    /* background-color: brown; */
-    /* background-color: rgb(197, 231, 158); */
-    /* translate:-50%; */
+    height: 50em;
+    width: 1618.75em;
+    top:1.563em;
+    background-color: rgb(197, 231, 158);
     position: absolute;
-    /* transform-origin: right top; */
     display: flex;
-    gap: 440px;
+    gap: 27.5em;
     justify-content: center;
     flex-direction: row;
 }
 
+#descriptionPageLivre{
+     background-color: rgba(240, 248, 255, 0.253);   
+     border: 0.2em solid black;
+     width: 37.5em;
+     height: 25em;
+     display: flex;
+     flex-direction: column;
+     gap: 1.25em;
 
-
-#chocolat{
-    background-color: aquamarine;
-    width: 500px;
-    height: 500px;
 }
 
-/* 
-#idTest{
-    position: absolute;
-    display: flex;
-    gap: 440px;
-    justify-content: center;
-    flex-direction: row;
-    background-color: brown;
-    width: 20000px;
-} */
-
+/* Éléments qui se retrouvent dans chaque livre */
 .divLivre{
-    /* background-color: rgb(251, 255, 0); */
     background-color: rgba(240, 248, 255, 0.253);
-    width: 450px;
-    padding: 15px;
-    top:0;
+    width: 9.375em;
+    padding: 1em;
+    top:-13.75em;
     position: absolute;
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    border: 2px solid black;
-}
-
-.imgLitt{
-    height:200px;
-    width: 200px;
-    padding: 10px;
+    gap: 1.25em;
+    border: .2em solid black;
 }
 
 #infoHaut{
@@ -75,6 +56,13 @@
     flex-direction: column;
     align-items: center;
 }
+
+.imgLitt{
+    height:12.5em;
+    width: 12.5em;
+    padding: .625em;
+}
+
 
 #date{
     display: flex;
